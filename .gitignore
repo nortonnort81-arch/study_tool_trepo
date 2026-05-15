@@ -1,0 +1,17 @@
+.env
+.env.*
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# PHP tooling
+/vendor/
+
+# React Native app artifacts
+/react-native-app/node_modules/
+/react-native-app/.expo/
+/react-native-app/.expo-shared/
+/react-native-app/dist/
+/react-native-app/android/
+/react-native-app/ios/
